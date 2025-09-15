@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favorite Books</title>
+</head>
+<body>
+
+    <header>
+       <center> <h1>📚 My Favorite Story Books</h1>
+        <p><em>Exploring the worlds of <strong>darkness</strong>, <strong>fantasy</strong>, 
+        <strong>sci-fi</strong>, <strong>time travel</strong>, and <strong>horror</strong>.</em></p>
+        <hr> </center>
+    </header>
+
+    <nav>
+        <p><center>Jump to: 
+            <a href="#list">Top 5</a> | 
+            <a href="#others">Other Books</a> | 
+            <a href="#details">Descriptions</a> | 
+            <a href="#table">Table View</a></center>
+        </p>
+    </nav>
+
+    <section id="list">
+       <center> <h2>Top 5 Favorites</h2> </center>
+        <ol>
+            <li><mark>Frankenstein</mark> by Mary Shelley</li>
+            <li><u>1984</u> by George Orwell</li>
+            <li><abbr title="Herbert George">H.G.</abbr> Wells - The Time Machine</li>
+            <li>House of Leaves <small>(Modern Horror)</small></li>
+            <li>The Dark Tower Series <sup>by Stephen King</sup></li>
+        </ol>
+    </section><hr>
+
+    <section id="others">
+       <center> <h2>Other Great Reads</h2></center>
+        <ul>
+            <li><b>Dracula</b> by Bram Stoker</li>
+            <li><i>Kindred</i> by Octavia E. Butler</li>
+            <li><cite>Coraline</cite> by Neil Gaiman</li>
+            <li>The Left Hand of Darkness <del>by Unknown</del> <ins>by Ursula K. Le Guin</ins></li>
+            <li>Slaughterhouse-Five by Kurt Vonnegut</li>
+        </ul>
+    </section><hr>
+
+    <section id="details">
+        <center><h2>Book Descriptions</h2></center>
+        <dl>
+            <dt><strong>Frankenstein</strong></dt>
+            <dd>A gothic story of science and horror.</dd>
+
+            <dt><strong>The Time Machine</strong></dt>
+            <dd>A classic <code>time travel</code> story exploring future worlds.</dd>
+
+            <dt><strong>House of Leaves</strong></dt>
+            <dd>A mysterious <q>book within a book</q> full of psychological horror.</dd>
+
+            <dt><strong>Kindred</strong></dt>
+            <dd>A mix of time travel and history, exploring slavery and identity.</dd>
+
+            <dt><strong>The Dark Tower Series</strong></dt>
+            <dd>An <em>epic fantasy-horror</em> saga combining multiple worlds.</dd>
+        </dl>
+    </section><hr>
+
+    <section id="table">
+       <center> <h2>Books in a Table Format</h2></center>
+      <center>  <table border="1">
+            <caption>Favorite Books Overview</caption>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Genre</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Frankenstein</td>
+                    <td>Mary Shelley</td>
+                    <td>Dark / Gothic Horror</td>
+                </tr>
+                <tr>
+                    <td>1984</td>
+                    <td>George Orwell</td>
+                    <td>Dystopian Sci-Fi</td>
+                </tr>
+                <tr>
+                    <td>The Time Machine</td>
+                    <td>H.G. Wells</td>
+                    <td>Sci-Fi / Time Travel</td>
+                </tr>
+                <tr>
+                    <td>House of Leaves</td>
+                    <td>Mark Z. Danielewski</td>
+                    <td>Modern Horror</td>
+                </tr>
+                <tr>
+                    <td>The Dark Tower</td>
+                    <td>Stephen King</td>
+                    <td>Fantasy / Horror</td>
+                </tr>
+            </tbody>
+        </table>
+    </section><hr>   </center>
+
+    <section>
+        <h2>Which book do you like?</h2>
+        <form>
+            <label for="book">Choose one: </label>
+            <select id="book" name="book">
+                <option>Frankenstein</option>
+                <option>1984</option>
+                <option>The Time Machine</option>
+                <option>House of Leaves</option>
+                <option>The Dark Tower</option>
+            </select>
+            <br><br>
+            <label>Your Name: <input type="text" name="name"></label><br><br>
+            <label><input type="checkbox" name="newsletter"> Subscribe for updates</label><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 My Book Collection </p>
+    </footer>
+
+</body>
+</html>
